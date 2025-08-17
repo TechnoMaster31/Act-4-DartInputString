@@ -1,0 +1,18 @@
+import 'dart:io';
+
+void main() {
+  print('📝 User Registration');
+
+  stdout.write('Enter your first name: ');
+  String firstName = stdin.readLineSync() ?? '';
+
+  stdout.write('Enter your last name: ');
+  String lastName = stdin.readLineSync() ?? '';
+
+  stdout.write('Enter your email address: ');
+  String email = stdin.readLineSync() ?? '';
+
+  print('\n✅ Registration Complete!');
+  print('Name : $firstName $lastName');
+  print('Email: $email');
+}
